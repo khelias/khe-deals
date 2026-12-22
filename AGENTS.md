@@ -134,7 +134,7 @@ seeds the state (everything seen, nothing alerted).
   credits or month.
 - **Renovate** opens pull requests and merges nothing itself: the
   workflow's jobs hold the bot and watch tokens and the Claude API key,
-  so an action update is read and merged by hand like any workflow diff.
+  so an action update is read and merged by hand.
 - **The 60-day rule:** GitHub disables a public repo's schedule after 60
   days without activity, and emails the owner first. Merging Renovate's
   pull requests keeps it active; if it stops anyway, enable the workflow
