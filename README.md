@@ -39,11 +39,12 @@ the local runs and the operating notes are in [`AGENTS.md`](AGENTS.md).
 
 ## Where it runs
 
-GitHub Actions on GitHub-hosted runners, in this repo, on a schedule. The
-searches are in the private `khelias/khe-deals-watches`.
+It ran in GitHub Actions on GitHub-hosted runners, in this repo, on a
+schedule. The searches are in the private `khelias/khe-deals-watches`.
 
-The scheduled workflow has been paused since 2026-11-18 and stays off until
-its Claude API key is set.
+**Archived on 2026-12-24.** The bot ran for a day in November 2026: GitHub
+started 2 of about 106 scheduled runs, too few for alerts, and the purchase it
+watched for was put off. The workflow is off and its keys are deleted.
 
 ## More
 
